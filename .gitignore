@@ -1,0 +1,33 @@
+# Environment variables and secrets
+.env
+**/.env
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+dist/
+
+# Uploaded and generated data
+uploads/
+uploaded_files/
+faiss_indexes/
+scratch/
+
+# Database and logs
+*.db
+*.sqlite
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+backend/.env
+/backend
+backend/.env

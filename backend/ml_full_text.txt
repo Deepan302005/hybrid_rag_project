@@ -1,0 +1,239 @@
+Fundamentals of Machine Learning         
+Unit III 
+ Department of Information Technology
+ 
+ 
+REC, Chennai, TamilNadu, India.
+1
+Neural Network Representation
+➢Neural Network" is derived from Biological neural 
+networks that develop the structure of a human brain.              
+➢Human brain that has neurons interconnected to one another. 
+➢Artificial neural networks also have neurons that are 
+interconnect  to one another in various layers of the 
+networks. 
+➢These neurons are known as nodes. 
+Neural Network Representation
+➢An Artificial Neural Network in the field of Artificial intelligence where 
+it attempts to mimic the network of neurons makes up a human brain so that 
+computers will have an option to understand things and make decisions in a 
+human-like manner. 
+➢The artificial neural network is designed by programming computers to 
+behave simply like interconnected brain cells.
+Example of Artificial Neural Network
+➢Consider an example of a digital logic gate that takes an input and gives an 
+output. 
+➢"OR" gate, which takes two inputs. 
+➢If one or both the inputs are "On," then we get "On" in output. 
+➢If both the inputs are "Off," then we get "Off" in output. 
+➢Here the output depends upon input.
+Architecture of Neural Networks
+5
+➢To understand the concept of the architecture of an artificial 
+neural network, we have to understand what a neural network 
+consists of. 
+➢Neural network that consists of a large number of artificial 
+neurons, which are termed units arranged in a sequence of layers.
+Architecture of Neural Networks
+6
+•
+Artificial Neural Network primarily consists of three layers:
+Input Layer:
+•
+As the name suggests, it accepts inputs in several different formats provided 
+by the programmer.
+Hidden Layer:
+•
+The hidden layer presents in-between input and output layers. It performs 
+all the calculations to find hidden features and patterns.
+Output Layer:
+➢The input goes through a series of transformations using the hidden 
+layer, which finally results in output that is conveyed using this layer.
+Architecture of Neural Networks
+7
+➢The artificial neural network takes input and computes the weighted sum of 
+the inputs and includes a bias. 
+➢This computation is represented in the form of a transfer function. 
+➢It determines weighted total is passed as an input to an activation function to 
+produce the output. 
+➢Activation functions choose whether a node should fire or not. 
+➢Only those who are fired make it to the output layer. 
+➢There are distinctive activation functions available that can be applied upon 
+the sort of task we are performing. 
+Perceptron
+8
+➢Perceptron is a building block of an Artificial Neural Network. 
+➢Initially, in the mid of 19th century, Mr. Frank Rosenblatt invented the 
+Perceptron 
+➢Used to perform certain calculations to detect input data capabilities or 
+business intelligence. 
+➢Perceptron is a linear Machine Learning algorithm used for supervised 
+learning. 
+➢This algorithm enables neurons to learn elements and processes them 
+one by one during preparation. 
+➢Perceptron is a supervised learning algorithm of binary classifiers. 
+➢Consider it as a single-layer neural network with four main 
+parameters, i.e., input values, weights and Bias, net sum, and an 
+activation function. 
+Basic Components of Perceptron
+9
+❑Mr. Frank Rosenblatt invented the perceptron model as a binary 
+classifier which contains three main components.
+Input Nodes or Input Layer
+➢Primary component of Perceptron which accepts the initial data into the 
+system for further processing.
+➢Each input node contains a real numerical value.
+Weight and Bias
+➢Weight parameter represents the strength of the 
+connection between units. 
+➢This is another most important parameter of Perceptron 
+components. 
+➢Weight is directly proportional to the strength of the 
+associated input neuron in deciding the output. 
+➢Further, Bias can be considered as the line of intercept in 
+a linear equation.
+Basic Components of Perceptron
+Basic Components of Perceptron
+Activation Function
+Thes are the final and important components that help to 
+determine whether the neuron will fire or not. Activation 
+Function can be considered primarily as a step function.
+Types of Activation Functions
+✓Sign function 
+✓Step function
+✓Sigmoid function
+➢Activation function may differ in perceptron models by 
+checking whether the learning process is slow or has 
+vanishing or exploding gradients. 
+How does Perceptron work?
+➢In Machine Learning, Perceptron is considered as a single-layer neural network.
+➢ Consists of four main parameters named input values (Input nodes), weights 
+and Bias, net sum, and an activation function. 
+➢Perceptron model multiplies of all input values and their weights, then adds 
+these values together to create the weighted sum. 
+➢Then this weighted sum is applied to the activation function 'f' to obtain the 
+desired output. 
+➢This activation function is also known as the step function and is represented 
+by 'f'.
+Perceptron Model
+∑wi*xi = x1*w1 + x2*w2 +…wn*xn
+Add a special term called bias 'b' to this weighted sum to 
+improve the model's performance.
+ 
+∑wi*xi + b 
+➢an activation function is applied with the above-
+mentioned weighted sum, which gives us output either in 
+binary form or a continuous value
+ 
+ 
+Y = f(∑wi*xi + b)
+Sunday, December 28, 2025
+13
+Types of Perceptron Model
+Based on the layers, Perceptron models are divided into two types. These are as 
+follows:
+➢
+Single-layer Perceptron Model
+➢
+Multi-layer Perceptron model
+"Single-layer perceptron can learn only linearly separable patterns.".
+Sunday, December 28, 2025
+14
+Multi-Layer Perceptron Model
+Multi-layer perceptron model also has the same model 
+structure as single-layer perceptron model but has a greater 
+number of hidden layers.
+The multi-layer perceptron model is also known as the 
+backpropagation algorithm, which executes in two stages as 
+follows:
+Forward Stage :
+➢Activation functions start from the input layer in the forward 
+stage and terminate on the output layer.
+Sunday, December 28, 2025
+15
+Multi-Layer Perceptron Model
+Backward Stage
+➢Weight and bias values are modified as per the model's 
+requirement. 
+➢Error between actual output and demanded originated 
+backward on the output layer and ended on the input layer.
+➢Activation function does not remain linear, similar to a single 
+layer perceptron model. 
+➢Instead of linear, activation function can be executed as 
+sigmoid, TanH, ReLU, etc., for deployment.
+Sunday, December 28, 2025
+16
+Multi-Layer Perceptron Model
+Sunday, December 28, 2025
+17
+Advantages
+➢A multi-layered perceptron model can be used to solve complex 
+non-linear problems.
+➢It works well with both small and large input data.
+➢It helps us to obtain quick predictions after the training.
+➢It helps to obtain the same accuracy ratio with large as well as small 
+data
+Multi-Layer Perceptron Model
+Sunday, December 28, 2025
+18
+Disadvantages
+➢In Multi-layer perceptron, computations are difficult and time-
+consuming.
+➢it is difficult to predict how much the dependent variable 
+affects each independent variable
+➢The model functioning depends on the quality of the training
+Perceptron function ''f(x)'' can be achieved as output by 
+multiplying the input 'x' with the learned weight coefficient 'w’.
+ 
+ 
+f(x)=1; if w.x+b>0 otherwise, f(x)=0
+- 'w' represents real-valued weights vector , 'b' represents the bias, 'x' represents a 
+vector of input x values
+Sunday, December 28, 2025
+19
+20
+OR FUNCTION
+https://www.youtube.com/watch?v=uxmNDN
+b0u9A
+
+What is Margin?
+
+The margin is the distance between the hyperplane and the nearest data points from 
+both classes.
+
+The nearest points are called Support Vectors
+
+SVM tries to maximize this distance
+
+What the Diagram Shows
+
+Middle line → Hyperplane (Decision Boundary)
+
+Two parallel lines → Margins
+
+Closest points touching margins → Support Vectors
+
+Distance between margins → Maximum Margin
+
+Why Maximum Margin?
+
+If margin is large:
+
+ Model is more confident
+ Less sensitive to noise
+ Better generalization
+ Lower overfitting
+
+If margin is small:
+
+✘ Model may overfit
+✘ Small changes in data can change boundary
+How do you calculate  
+How do you calculate  
+How do you calculate  
+How to Generate Hyperplane
+How to Generate Hyperplane
+https://www.youtube.com/watch?v=ivPoCcYfFAw
+How do you calculate : 
+https://www.youtube.com/watch?v=03Irk
+MM4E6M

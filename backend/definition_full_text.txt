@@ -1,0 +1,128 @@
+BUSINESS INTELLIGENCE
+IT23C11 | VI SEMESTER
+AGENDA
+2
+▪About BI
+▪Outcomes?
+▪Unit 1
+▪Summary
+BUSINESS 
+INTELLIGENCE
+3
+Strategies, methodologies, and 
+technologies used by enterprises for 
+data analysis and management to 
+inform decision-making and improve 
+business performance.
+CONTD…
+4
+It involves 
+•
+collecting, 
+•
+transforming, 
+•
+analyzing, and 
+•
+presenting business data, 
+often through visualizations and 
+dashboards, to uncover trends, identify 
+problems, and make informed choices. 
+5
+DIFFERENCE B/W DATA SCIENCE & BI
+Parameters
+Data Science
+BI
+Concept
+It is a ﬁeld that uses mathematics, statistics, and 
+various other tools to discover the hidden 
+patterns in the data.
+It is a set of technologies, applications, and 
+processes used by the enterprises for business 
+data analysis.
+Perception
+Looking Forward
+Looking Backward
+Role
+Using Statistics & Mathematics on the dataset to 
+uncover hidden patterns, analyze, and forecast 
+the upcoming situation.
+BI is about arranging dataset, extracting the 
+useful information, and visualizing it to a 
+dashboard.
+Data Sources
+It deals with both structured as well as 
+unstructured data. Like logs, SQL, NoSQL, or text
+It mainly deals only with structured data. Mostly 
+SQL, but some time Data Warehouse)
+Approach
+Statistics, Machine Learning, and Graph
+Statistics & Visualization
+Focus
+It focuses on the future.
+It focuses on the past and present.
+6
+Type of Analysis
+Predictive(using past data to predict 
+future), Prescriptive(recommend for 
+better outcomes)
+Descriptive(what happened past)
+Scope
+Speciﬁc
+General
+Expertise
+Its expertise is data scientist.
+Its expertise is the business user.
+Flexibility
+Data science is much more ﬂexible 
+because data sources can be added as 
+per requirement.
+It is less ﬂexible, as, in business 
+intelligence, data sources need to be 
+pre-planned.
+Method
+It makes the use of the scientiﬁc 
+method.
+It makes the use of the analytic 
+method.
+Complexity
+It has a higher complexity in 
+comparison to BI.
+It is much simpler in comparison to 
+data science.
+Questions
+It deals with the questions of what 
+will happen and what if.
+It deals with the question of what 
+happened.
+7
+HOW IT WORKS??
+1.
+Data Collection and Transformation:
+BI tools gather data from various sources, including operational systems, customer data, and external information, and 
+then transform it into a uniﬁed dataset for analysis, typically using ETL (Extract, Transform, Load) processes. 
+2.
+Data Analysis and Insight Generation
+BI tools analyze this data to identify patterns, trends, and inconsistencies, often employing techniques like 
+data mining, descriptive, statistical, and predictive analytics. 
+3.  Data Visualization and Reporting
+The insights generated are then presented in user-friendly formats like reports, dashboards, charts, and 
+graphs, making complex information easier to understand and share. 
+4.
+Actionable Insights
+By providing real-time access to historical and current data in context, BI empowers businesses to quickly 
+translate insights into actions, leading to better decision-making and improved operational efficiency. 
+8
+BENIFITS OF BI
+●
+Faster and Improved Decision-Making: Provides timely and accurate data for strategic and daily decisions.
+●
+Optimized Internal Processes: Helps in identifying areas for improvement and streamlining operations.
+●
+Increased Efficiency and Productivity: Leads to better resource allocation and workflow management.
+●
+Early Problem Detection and Trend Identification: Allows businesses to proactively address issues and capitalize 
+on market opportunities.
+●
+Enhanced Competitiveness: Helps in gaining a competitive edge through data-driven strategies.
+9
